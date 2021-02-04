@@ -11,23 +11,25 @@ Or you can even use the <style></style> tag in the head
 ### Background Color
 The CSS background-color property defines the background color for an HTML element.
 
-`<body style="background-color:powderblue;">`
-
-`<h1>This is a heading</h1>`
-
-`<p>This is a paragraph.</p>`
-
-`</body>`
+`style="background-color:powderblue;"`
 
 ### Text Color
 The CSS `color` property defines the text color for an HTML element.
 
+`style="color:blue;"`
+
 ### Fonts
 The CSS `font-family` property defines the font to be used for an HTML element.
+
+`style="font-family:verdana;"`
 
 ### Text Size
 The CSS `font-size` property defines the text size for an HTML element.
 
+`style="text-align:center;"`
+
 ### Text Alignment
-The CSS `text-align` property defines the horizontal text alignment for an HTML element
+The CSS `text-align` property defines the horizontal text alignment for an HTML element.
+
+`style="text-align:center;"`
 
