@@ -18,3 +18,16 @@ The CSS background-color property defines the background color for an HTML eleme
 `<p>This is a paragraph.</p>`
 
 `</body>`
+
+### Text Color
+The CSS `color` property defines the text color for an HTML element.
+
+### Fonts
+The CSS `font-family` property defines the font to be used for an HTML element.
+
+### Text Size
+The CSS `font-size` property defines the text size for an HTML element.
+
+### Text Alignment
+The CSS `text-align` property defines the horizontal text alignment for an HTML element
+
