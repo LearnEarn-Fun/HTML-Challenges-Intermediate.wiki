@@ -1,3 +1,3 @@
-HTML Tutorials for Intermediate
+HTML Intermediate Tutorials 
 
 © 2021, Learn Earn & Fun, Inc.
