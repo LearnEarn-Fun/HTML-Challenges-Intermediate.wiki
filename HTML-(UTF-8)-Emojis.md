@@ -1,6 +1,6 @@
 ## Emoji Reference
 
-Char	Dec	Hex	Name
+Char	Dec	Hex	
 
 ⌚	8986	231A	
 
