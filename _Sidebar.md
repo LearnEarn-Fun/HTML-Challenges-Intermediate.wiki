@@ -14,6 +14,6 @@
       * [HTML Form Input Types](https://github.com/LearnEarn-Fun/HTML-Challenges-Intermediate/wiki/HTML-Forms-Input-Types)
   * [HTML Tables](https://github.com/LearnEarn-Fun/HTML-Challenges-Intermediate/wiki/HTML-Tables)
   * [HTML IFrames](https://github.com/LearnEarn-Fun/HTML-Challenges-Intermediate/wiki/HTML-IFrames)
-  * [HTML Symbols Reference](https://github.com/LearnEarn-Fun/HTML-Challenges-Intermediate/wiki/HTML-Symbols)
-  * [HTML Emojis(UTF-8) Reference](https://github.com/LearnEarn-Fun/HTML-Challenges-Intermediate/wiki/HTML-UTF-8)
+  * [HTML Symbols(UTF-8) Reference](https://github.com/LearnEarn-Fun/HTML-Challenges-Intermediate/wiki/HTML-Symbols(UTF-8)-Reference)
+  * [HTML Emojis(UTF-8) Reference](https://github.com/LearnEarn-Fun/HTML-Challenges-Intermediate/wiki/HTML-(UTF-8)-Emojis)
   * [HTML Video Embeds](https://github.com/LearnEarn-Fun/HTML-Challenges-Intermediate/wiki/HTML-Video-Embeds)
